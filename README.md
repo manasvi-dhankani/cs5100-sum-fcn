@@ -1,6 +1,6 @@
 # Video summarization with SUM-FCN
 
-CS5100 research pathway project. This Python and PyTorch reimplementation tests the supervised SUM-FCN from Rochan, Ye, and Wang (ECCV 2018). A temporal CNN scores individual frames, and a knapsack optimizer selects whole shots under a 15% duration budget. F1 measures frame overlap with human summaries.
+Reimplementaiton of SUM-FCN. This Python and PyTorch reimplementation tests the supervised SUM-FCN from Rochan, Ye, and Wang (ECCV 2018). A temporal CNN scores individual frames, and a knapsack optimizer selects whole shots under a 15% duration budget. F1 measures frame overlap with human summaries.
 
 ## Run the project
 
