@@ -1,0 +1,15 @@
+dataset,variant,mean_f1,std_across_seeds,min_seed,max_seed,seeds
+SumMe,trained_hard,34.70,5.82,28.41,42.45,3
+SumMe,trained_probability,45.84,1.20,44.19,46.98,3
+SumMe,untrained_probability,45.13,0.83,43.97,45.85,3
+SumMe,random,41.41,0.65,40.71,42.27,3
+SumMe,equal,45.79,0.00,45.79,45.79,3
+SumMe,selected_hard,10.53,1.82,9.16,13.10,3
+SumMe,selected_probability,14.75,0.07,14.67,14.84,3
+TVSum,trained_hard,42.44,13.40,26.05,58.87,3
+TVSum,trained_probability,58.10,1.93,55.41,59.86,3
+TVSum,untrained_probability,59.41,1.26,57.66,60.55,3
+TVSum,random,46.48,0.28,46.11,46.77,3
+TVSum,equal,58.87,0.00,58.87,58.87,3
+TVSum,selected_hard,13.84,1.13,12.27,14.84,3
+TVSum,selected_probability,14.81,0.04,14.75,14.83,3
