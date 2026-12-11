@@ -39,8 +39,7 @@ Continuous scores improved F1 and made it more stable across seeds. The controls
 
 See [all runs](results/multi_seed_runs.csv), the [three-seed summary](results/multi_seed_summary.csv), the [single-seed summary](results/single_seed_summary.csv), and the [cutoff experiment](results/cutoff_validation.csv).
 
-## References and AI assistance
-
+## References
 - Rochan, Ye, and Wang. [Video Summarization Using Fully Convolutional Sequence Networks](https://arxiv.org/abs/1805.10538). ECCV 2018.
 - [PGL-SUM feature datasets and split files](https://github.com/e-apostolidis/PGL-SUM/tree/master/data).
 
